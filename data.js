@@ -1,7 +1,7 @@
 /* 
   技能儀表板 — 資料檔（通常只需要編輯這裡）
   - profile.name：填入你的姓名
-  - profile.lang：填入你的主力語言
+  - profile.lang：TypeScript
   - done: false → true：學會後把技能點亮
   - W2 之後：把講師發的整包物件貼到對應週次（替換整個 { ... }）
 
